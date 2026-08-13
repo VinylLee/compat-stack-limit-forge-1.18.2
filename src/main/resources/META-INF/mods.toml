@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="[40,)"
+license="MIT"
+issueTrackerURL="https://github.com/VinylLee/compat-stack-limit-forge-1.18.2/issues"
+
+[[mods]]
+modId="compatstacklimit"
+version="1.1.1"
+displayName="Compat Stack Limit"
+authors="VinylLee"
+displayURL="https://github.com/VinylLee/compat-stack-limit-forge-1.18.2"
+description='''
+Compatibility-first stack-size extender for Minecraft 1.18.2 Forge.
+Raises standard 16/64 item stacks and default 64-slot ceilings to 127, adds
+exact-ID DeceasedCraft loose-ammo compatibility, and preserves special ordnance.
+'''
+
+[[dependencies.compatstacklimit]]
+modId="forge"
+mandatory=true
+versionRange="[40.2.4,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.compatstacklimit]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.18.2,1.19)"
+ordering="NONE"
+side="BOTH"

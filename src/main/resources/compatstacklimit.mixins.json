@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.compatstacklimit.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "compatstacklimit.refmap.json",
+  "priority": 100,
+  "mixins": [
+    "ItemStackMixin",
+    "ContainerMixin",
+    "SlotMixin",
+    "ItemStackHandlerMixin"
+  ],
+  "client": [],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
